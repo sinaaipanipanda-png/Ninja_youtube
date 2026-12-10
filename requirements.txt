@@ -1,0 +1,4 @@
+aiogram>=3.25,<4
+pytubefix>=11.4,<12
+imageio-ffmpeg>=0.6.0
+aiohttp>=3.9,<4
