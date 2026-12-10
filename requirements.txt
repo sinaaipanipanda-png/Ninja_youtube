@@ -1,3 +1,0 @@
-aiogram>=3.25,<4
-yt-dlp>=2025.11.12
-imageio-ffmpeg>=0.6.0
